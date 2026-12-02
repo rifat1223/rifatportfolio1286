@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#78350f"/><stop offset="1" stop-color="#d97706"/></linearGradient></defs>
+<rect width="440" height="240" fill="url(#g)"/>
+<circle cx="370" cy="40" r="90" fill="#ffffff" opacity="0.06"/>
+<circle cx="60" cy="230" r="70" fill="#ffffff" opacity="0.05"/>
+<g transform="translate(40 58)"><path d="M4 28 l36 -22 l36 22 z M12 34 v30 M30 34 v30 M50 34 v30 M68 34 v30 M4 72 h72" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="40" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Bank System</text>
+<text x="40" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" opacity="0.8">Java OOP project</text>
+</svg>

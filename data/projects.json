@@ -1,0 +1,90 @@
+[
+  {
+    "title": "CampusEats REST API",
+    "type": "backend",
+    "typeLabel": "Backend",
+    "year": 2025,
+    "featured": true,
+    "stack": ["Node.js", "Express", "MongoDB", "JWT"],
+    "summary": "Back end for a campus canteen ordering app: menu, cart, orders and order status, with login using JSON Web Tokens and role-based access for canteen staff.",
+    "image": "images/project-campuseats.svg",
+    "repo": "https://github.com/"
+  },
+  {
+    "title": "DIU Notice Board",
+    "type": "fullstack",
+    "typeLabel": "Full-stack",
+    "year": 2025,
+    "featured": true,
+    "stack": ["Laravel", "MySQL", "Blade", "Bootstrap"],
+    "summary": "A department notice board where admins post notices with PDF attachments and students filter them by category. Includes an admin panel and search.",
+    "image": "images/project-noticeboard.svg",
+    "repo": "https://github.com/"
+  },
+  {
+    "title": "Shortly – URL Shortener",
+    "type": "backend",
+    "typeLabel": "Backend",
+    "year": 2025,
+    "featured": true,
+    "stack": ["Node.js", "PostgreSQL", "Redis"],
+    "summary": "Turns long links into short codes and counts clicks per link. Redis caches popular links so redirects stay fast under load.",
+    "image": "images/project-shortly.svg",
+    "repo": "https://github.com/"
+  },
+  {
+    "title": "DevChat",
+    "type": "fullstack",
+    "typeLabel": "Full-stack",
+    "year": 2024,
+    "featured": false,
+    "stack": ["Express", "Socket.io", "JavaScript"],
+    "summary": "Real-time chat with rooms, typing indicators and online status. Messages are pushed instantly over WebSockets instead of reloading the page.",
+    "image": "images/project-devchat.svg",
+    "repo": "https://github.com/"
+  },
+  {
+    "title": "Library Management API",
+    "type": "backend",
+    "typeLabel": "Backend",
+    "year": 2024,
+    "featured": false,
+    "stack": ["Python", "Django REST", "SQLite"],
+    "summary": "API for adding books, issuing and returning them, and calculating late fees. Documented with Swagger so the front-end team could test every endpoint.",
+    "image": "images/project-library.svg",
+    "repo": "https://github.com/"
+  },
+  {
+    "title": "Expense Tracker",
+    "type": "fullstack",
+    "typeLabel": "Full-stack",
+    "year": 2024,
+    "featured": false,
+    "stack": ["PHP", "MySQL", "JavaScript", "Chart.js"],
+    "summary": "Records daily expenses by category and shows monthly charts. Users sign up, log in and export their data as CSV.",
+    "image": "images/project-expense.svg",
+    "repo": "https://github.com/"
+  },
+  {
+    "title": "Bank System (OOP)",
+    "type": "programming",
+    "typeLabel": "Programming",
+    "year": 2023,
+    "featured": false,
+    "stack": ["Java", "OOP"],
+    "summary": "Console banking system built with classes, inheritance and interfaces: savings and current accounts, transfers and a transaction history.",
+    "image": "images/project-bank.svg",
+    "repo": "https://github.com/"
+  },
+  {
+    "title": "Pathfinding Visualizer",
+    "type": "programming",
+    "typeLabel": "Programming",
+    "year": 2023,
+    "featured": false,
+    "stack": ["C++", "BFS", "Dijkstra"],
+    "summary": "Finds the shortest path on a grid maze with BFS and Dijkstra and prints each step, made for my Data Structures and Algorithms course.",
+    "image": "images/project-path.svg",
+    "repo": "https://github.com/"
+  }
+]

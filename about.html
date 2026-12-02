@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Md Rifat Munshi: education, tech stack, learning journey and achievements.">
+  <meta name="author" content="Md Rifat Munshi">
+  <title>Md Rifat Munshi | About</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header + shared navigation ===== -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Rifat <span>Munshi</span></a>
+      <nav class="main-nav" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch colour theme">Light</button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="kicker">About</span>
+        <h1>The person behind the code</h1>
+        <p>Who I am, what I studied, the tools I use and how I got here.</p>
+      </div>
+    </section>
+
+    <!-- ===== Bio ===== -->
+    <section>
+      <div class="container about-grid">
+        <img class="avatar" src="images/avatar.jpg" alt="Portrait of Md Rifat Munshi" width="280" height="280">
+        <div>
+          <h2>Hi, I'm Rifat</h2>
+          <p>
+            I study Computer Science &amp; Engineering at Daffodil International University
+            in Dhaka. I started with C in my first semester, and the first time I connected
+            a form to a real database I knew I wanted to work on the server side.
+          </p>
+          <p>
+            Today I build REST APIs and web apps with Node.js, Express and Laravel, and I
+            care about the details: clean routes, sensible database design and code that
+            the next developer can read. Right now I'm learning Go, along with Docker and system design, so my
+            projects are ready for real traffic.
+          </p>
+          <ul class="facts">
+            <li><b>Name</b> Md Rifat Munshi</li>
+            <li><b>Location</b> Dhaka, Bangladesh</li>
+            <li><b>Studying</b> B.Sc. in CSE, Daffodil International University</li>
+            <li><b>Focus</b> Backend &amp; web development</li>
+            <li><b>Learning</b> Go (Golang), Docker, system design</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section class="pt-0">
+      <div class="container">
+        <span class="kicker">Education</span>
+        <h2>Academic background</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Education history</caption>
+            <thead>
+              <tr><th scope="col">Degree</th><th scope="col">Institution</th><th scope="col">Year</th><th scope="col">Result</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>B.Sc. in Computer Science &amp; Engineering</td><td>Daffodil International University</td><td>2022 – present</td><td>CGPA 3.28 / 4.00</td></tr>
+              <tr><td>Higher Secondary Certificate (HSC)</td><td>Uttara High School and College</td><td>2021</td><td>GPA 5.00 / 5.00</td></tr>
+              <tr><td>Secondary School Certificate (SSC)</td><td>Siraj Uddin Sarkar Vidyaniketan and College</td><td>2019</td><td>GPA 4.61 / 5.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Tech stack ===== -->
+    <section class="pt-0">
+      <div class="container">
+        <span class="kicker">Stack</span>
+        <h2>Tools I work with</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>Skills by area</caption>
+            <thead>
+              <tr><th scope="col">Area</th><th scope="col">Technologies</th><th scope="col">Level</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Backend</td><td>Node.js, Express, Laravel (PHP), Django REST</td><td><span class="pill strong">Strong</span></td></tr>
+              <tr><td>Databases</td><td>MySQL, PostgreSQL, MongoDB, Redis</td><td><span class="pill strong">Strong</span></td></tr>
+              <tr><td>Front end</td><td>HTML5, CSS3, JavaScript, jQuery, Bootstrap</td><td><span class="pill strong">Strong</span></td></tr>
+              <tr><td>Languages</td><td>C, C++, Java, Python, JavaScript, Go (learning)</td><td><span class="pill mid">Good</span></td></tr>
+              <tr><td>Tools</td><td>Git, GitHub, Postman, VS Code, Linux terminal</td><td><span class="pill strong">Daily use</span></td></tr>
+              <tr><td>Learning</td><td>Go (Golang), Docker, TypeScript, system design</td><td><span class="pill mid">In progress</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Journey (ordered) + Achievements (unordered) ===== -->
+    <section class="pt-0">
+      <div class="container two-col">
+        <div>
+          <span class="kicker">Journey</span>
+          <h2>How I learned to build</h2>
+          <ol class="steps">
+            <li><strong>2022 – First line of C</strong><span>Joined CSE at DIU and wrote my first programs in C.</span></li>
+            <li><strong>2023 – OOP and algorithms</strong><span>Java, C++ and data structures; built a bank system and a pathfinder.</span></li>
+            <li><strong>2024 – First web apps</strong><span>PHP and MySQL, then Laravel; shipped an expense tracker and a chat app.</span></li>
+            <li><strong>2025 – APIs at scale</strong><span>Node.js, Express, MongoDB and Redis; built CampusEats and Shortly.</span></li>
+            <li><strong>2026 – Learning Go</strong><span>Started Go for fast, simple back-end services, plus Docker and system design.</span></li>
+          </ol>
+        </div>
+        <div>
+          <span class="kicker">Achievements</span>
+          <h2>Things I'm proud of</h2>
+          <ul class="checks">
+            <li><strong>300+ problems solved</strong><span>On Codeforces, Beecrowd and LeetCode, mostly in C++.</span></li>
+            <li><strong>Top 20, intra-university programming contest</strong><span>Daffodil International University, 2024.</span></li>
+            <li><strong>Hackathon finalist</strong><span>Built a working donation-tracking API in 24 hours with a team of three.</span></li>
+            <li><strong>8 projects on GitHub</strong><span>Each with a README that explains how to run it.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="pt-0">
+      <div class="container">
+        <p class="lead">Docs I keep open: <a href="https://developer.mozilla.org/en-US/docs/Web" target="_blank" rel="noopener">MDN Web Docs</a>, <a href="https://nodejs.org/docs/latest/api/" target="_blank" rel="noopener">Node.js docs</a> and <a href="https://laravel.com/docs" target="_blank" rel="noopener">Laravel docs</a>. Curious about the code? <a href="projects.html">See my projects</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>&copy; <span id="year">2026</span> Md Rifat Munshi · Built with HTML, CSS, jQuery &amp; Ajax</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:rifat.munshi@example.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button id="toTop" type="button" aria-label="Back to top">↑</button>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

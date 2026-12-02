@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c4a6e"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs>
+<rect width="440" height="240" fill="url(#g)"/>
+<circle cx="370" cy="40" r="90" fill="#ffffff" opacity="0.06"/>
+<circle cx="60" cy="230" r="70" fill="#ffffff" opacity="0.05"/>
+<g transform="translate(40 58)"><circle cx="10" cy="66" r="8" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="70" cy="14" r="8" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 66 h24 v-26 h20 v-18" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 10"/></g>
+<text x="40" y="178" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Pathfinder</text>
+<text x="40" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#ffffff" opacity="0.8">Shortest path in C++</text>
+</svg>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Md Rifat Munshi for backend development, web apps, internships and freelance work.">
+  <meta name="author" content="Md Rifat Munshi">
+  <title>Md Rifat Munshi | Contact</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header + shared navigation ===== -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Rifat <span>Munshi</span></a>
+      <nav class="main-nav" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch colour theme">Light</button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="kicker">Contact</span>
+        <h1>Let's build something</h1>
+        <p>Need an API, a web app or an extra developer on your team? Send me the details.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container contact-grid">
+        <!-- ===== Details ===== -->
+        <aside class="panel">
+          <h2>Reach me</h2>
+          <p class="lead">I reply within 24 hours.</p>
+          <ul class="facts">
+            <li><b>Email</b> <a href="mailto:rifat.munshi@example.com">rifat.munshi@example.com</a></li>
+            <li><b>Phone</b> <a href="tel:+8801608033486">01608&#8209;033486</a></li>
+            <li><b>Location</b> Dhaka, Bangladesh</li>
+            <li><b>GitHub</b> <a href="https://github.com/" target="_blank" rel="noopener">github.com</a></li>
+          </ul>
+          <div class="copy-row mt-sm">
+            <button id="copyEmail" class="btn btn-ghost" type="button" data-email="rifat.munshi@example.com">Copy email</button>
+            <span class="copy-msg">✓ Copied</span>
+          </div>
+          <h3 class="mt">Available for</h3>
+          <ul class="checks">
+            <li>Backend and API development</li>
+            <li>Full-stack web apps</li>
+            <li>Internships and junior roles</li>
+            <li>Freelance and remote projects</li>
+          </ul>
+        </aside>
+
+        <!-- ===== Form ===== -->
+        <div class="panel">
+          <h2>Send a message</h2>
+          <div id="formOk" class="form-ok" role="status"></div>
+
+          <form id="contactForm" action="#" method="post" novalidate>
+            <div class="field">
+              <label class="lbl" for="name">Your name</label>
+              <input type="text" id="name" name="name" placeholder="e.g. Tanvir Ahmed" autocomplete="name">
+              <p class="err">Enter your name (at least 3 letters).</p>
+            </div>
+
+            <div class="field">
+              <label class="lbl" for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@company.com" autocomplete="email">
+              <p class="err">Enter a valid email address.</p>
+            </div>
+
+            <div class="field">
+              <label class="lbl" for="service">What do you need?</label>
+              <select id="service" name="service">
+                <option value="">Choose one</option>
+                <option value="api">A backend / REST API</option>
+                <option value="webapp">A full web app</option>
+                <option value="fix">Fixing or improving existing code</option>
+                <option value="hire">An internship or job</option>
+                <option value="other">Something else</option>
+              </select>
+              <p class="err">Choose what you need.</p>
+            </div>
+
+            <div class="field" id="workTypeField">
+              <span class="lbl">Type of work</span>
+              <div class="options">
+                <label><input type="radio" name="workType" value="freelance"> Freelance</label>
+                <label><input type="radio" name="workType" value="internship"> Internship</label>
+                <label><input type="radio" name="workType" value="fulltime"> Full-time</label>
+                <label><input type="radio" name="workType" value="collab"> Collaboration</label>
+              </div>
+              <p class="err">Pick one type of work.</p>
+            </div>
+
+            <div class="field">
+              <span class="lbl">Preferred stack <small>(optional, pick any)</small></span>
+              <div class="options">
+                <label><input type="checkbox" name="stack[]" value="Node.js"> Node.js</label>
+                <label><input type="checkbox" name="stack[]" value="Laravel"> Laravel</label>
+                <label><input type="checkbox" name="stack[]" value="Django"> Django</label>
+                <label><input type="checkbox" name="stack[]" value="MySQL"> MySQL</label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="lbl" for="message">Project details</label>
+              <textarea id="message" name="message" maxlength="500" placeholder="What are you building, and when do you need it?"></textarea>
+              <p id="charCount" class="counter">0 / 500</p>
+              <p class="err">Write at least 20 characters.</p>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <button type="reset" class="btn btn-ghost">Clear</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>&copy; <span id="year">2026</span> Md Rifat Munshi · Built with HTML, CSS, jQuery &amp; Ajax</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:rifat.munshi@example.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button id="toTop" type="button" aria-label="Back to top">↑</button>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

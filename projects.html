@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Backend, full-stack and programming projects by Md Rifat Munshi.">
+  <meta name="author" content="Md Rifat Munshi">
+  <title>Md Rifat Munshi | Projects</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header + shared navigation ===== -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Rifat <span>Munshi</span></a>
+      <nav class="main-nav" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch colour theme">Light</button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="kicker">Projects</span>
+        <h1>Things I've built</h1>
+        <p>APIs, full-stack apps and programming projects. Filter them by type.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="filters" role="group" aria-label="Filter projects by type">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="backend" aria-pressed="false">Backend</button>
+          <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full-stack</button>
+          <button class="filter-btn" type="button" data-filter="programming" aria-pressed="false">Programming</button>
+        </div>
+        <div id="projectGrid" class="project-grid"></div>
+        <p id="projectStatus" class="status">Loading projects…</p>
+      </div>
+    </section>
+
+    <!-- ===== Summary table ===== -->
+    <section class="pt-0">
+      <div class="container">
+        <span class="kicker">Overview</span>
+        <h2>Project summary</h2>
+        <div class="table-wrap">
+          <table>
+            <caption>All projects at a glance</caption>
+            <thead>
+              <tr><th scope="col">#</th><th scope="col">Project</th><th scope="col">Type</th><th scope="col">Main stack</th><th scope="col">Year</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>CampusEats REST API</td><td>Backend</td><td>Node.js, Express, MongoDB</td><td>2025</td></tr>
+              <tr><td>2</td><td>DIU Notice Board</td><td>Full-stack</td><td>Laravel, MySQL</td><td>2025</td></tr>
+              <tr><td>3</td><td>Shortly – URL Shortener</td><td>Backend</td><td>Node.js, PostgreSQL, Redis</td><td>2025</td></tr>
+              <tr><td>4</td><td>DevChat</td><td>Full-stack</td><td>Express, Socket.io</td><td>2024</td></tr>
+              <tr><td>5</td><td>Library Management API</td><td>Backend</td><td>Python, Django REST</td><td>2024</td></tr>
+              <tr><td>6</td><td>Expense Tracker</td><td>Full-stack</td><td>PHP, MySQL, Chart.js</td><td>2024</td></tr>
+              <tr><td>7</td><td>Bank System (OOP)</td><td>Programming</td><td>Java</td><td>2023</td></tr>
+              <tr><td>8</td><td>Pathfinding Visualizer</td><td>Programming</td><td>C++</td><td>2023</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Workflow (ordered list) ===== -->
+    <section class="pt-0">
+      <div class="container">
+        <span class="kicker">Workflow</span>
+        <h2>How I build an API</h2>
+        <ol class="steps">
+          <li><strong>List the endpoints</strong><span>Write every route, its method and what it returns before any code.</span></li>
+          <li><strong>Design the database</strong><span>Draw the tables or collections and their relations.</span></li>
+          <li><strong>Build and validate</strong><span>Code each route with input checks and clear error messages.</span></li>
+          <li><strong>Test in Postman</strong><span>Try good and bad requests until every case returns the right status code.</span></li>
+          <li><strong>Document and push</strong><span>Write the README and API docs, then push to GitHub.</span></li>
+        </ol>
+        <p class="lead">Have a project in mind? <a href="contact.html">Let's talk</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>&copy; <span id="year">2026</span> Md Rifat Munshi · Built with HTML, CSS, jQuery &amp; Ajax</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:rifat.munshi@example.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button id="toTop" type="button" aria-label="Back to top">↑</button>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

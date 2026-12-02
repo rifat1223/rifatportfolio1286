@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Md Rifat Munshi, backend and web developer. CSE student at Daffodil International University building REST APIs and web apps.">
+  <meta name="author" content="Md Rifat Munshi">
+  <title>Md Rifat Munshi | Home</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header + shared navigation ===== -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">Rifat <span>Munshi</span></a>
+      <nav class="main-nav" aria-label="Main menu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch colour theme">Light</button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="kicker">Hello, I am</span>
+          <h1><span class="accent">Md Rifat Munshi</span></h1>
+          <p class="tagline">I build the part of the web you don't see.</p>
+          <p class="role-line"><span id="role">Backend Developer</span><span class="caret"></span></p>
+          <p class="lead">
+            CSE student at Daffodil International University. I design REST APIs,
+            model databases and connect them to clean, fast front ends. Most of my
+            work runs on Node.js, Express, Laravel and MySQL, and I'm currently learning Go.
+          </p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">View projects</a>
+            <a href="contact.html" class="btn btn-ghost">Hire me</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img class="hero-photo" src="images/avatar.jpg" alt="Md Rifat Munshi" width="320" height="320">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Stats ===== -->
+    <section class="pt-0">
+      <div class="container stats">
+        <div class="stat"><strong>8</strong><span>projects shipped</span></div>
+        <div class="stat"><strong>15+</strong><span>REST endpoints per API</span></div>
+        <div class="stat"><strong>6</strong><span>programming languages</span></div>
+        <div class="stat"><strong>300+</strong><span>problems solved online</span></div>
+      </div>
+    </section>
+
+    <!-- ===== What I build ===== -->
+    <section class="pt-0">
+      <div class="container">
+        <span class="kicker">What I build</span>
+        <h2>Three things I do well</h2>
+        <ul class="grid-3 plain-list">
+          <li class="card">
+            <p class="icon">01</p>
+            <h3>REST APIs</h3>
+            <p>Clear routes, input validation, JWT login and proper error codes. Tested in Postman before anyone else touches them.</p>
+          </li>
+          <li class="card">
+            <p class="icon">02</p>
+            <h3>Full-stack web apps</h3>
+            <p>Server-side apps in Laravel or Express with responsive HTML, CSS and JavaScript on top.</p>
+          </li>
+          <li class="card">
+            <p class="icon">03</p>
+            <h3>Databases</h3>
+            <p>Normalised MySQL and PostgreSQL schemas, MongoDB for flexible data, Redis when speed matters.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Featured projects (Ajax) ===== -->
+    <section class="pt-0">
+      <div class="container">
+        <span class="kicker">Featured</span>
+        <h2>Recent projects</h2>
+        <div id="projectGrid" class="project-grid" data-limit="3"></div>
+        <p id="projectStatus" class="status">Loading projects…</p>
+        <p><a href="projects.html" class="btn btn-ghost">All projects →</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>&copy; <span id="year">2026</span> Md Rifat Munshi · Built with HTML, CSS, jQuery &amp; Ajax</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:rifat.munshi@example.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button id="toTop" type="button" aria-label="Back to top">↑</button>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
